@@ -1,0 +1,63 @@
+<html>
+
+<head>
+    <title>Projeto 01</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <script type="module" src="./app.js"></script>
+    <div class="container">
+        <canvas id="gl-canvas" width="512" height="512"></canvas>
+        <div id="overlay">
+            <div><strong>Info</strong></div>
+            <div>Curve: <span id="family"></span></div>
+            <div>t min: <span id="t0"></span></div>
+            <div>t max: <span id="t1"></span></div>
+            <div>Coefs: <span id="coefs"></span>
+                <div>
+                    <div>Points: <span id="points"></span></div>
+                </div>
+
+                <div id="bottomKeys">
+
+                    <div><strong>Keys</strong></div>
+                    <div>'h' - Toggle this panel</div>
+                    <div id="keysContent">
+                        <div>'1' : Curve 1</div>
+                        <div>'2' : Curve 2</div>
+                        <div>'3' : Curve 3</div>
+                        <div>'4' : Curve 4</div>
+                        <div>'5' : Curve 5</div>
+                        <div>'6' : Curve 6</div>
+                        <div>'↑' : Increase coefficient</div>
+                        <div>'↓' : Decrease coefficient</div>
+                        <div>'←' : Choose previous coefficient</div>
+                        <div>'→' : Choose next coefficient</div>
+                        <div>'⤒' : Increase upper limit</div>
+                        <div>'⤓' : Decrease upper limit</div>
+                        <div>'+' : Increase number of points</div>
+                        <div>'-' : Decrease number of points</div>
+                        <div>' ' : Toggle Animation</div>
+                        <div>'r' : Reset coefficientes</div>
+                        <div>'p' : Toggle Lines/Points</div>
+
+                        <div><strong>Change color</strong></div>
+                        <div class="colorBox" data-index="0"></div>
+                        <div class="colorBox" data-index="1"></div>
+                        <div class="colorBox" style="background-color: red;" data-index="2"></div>
+                        <div class="colorBox" style="background-color: green;" data-index="3"></div>
+                        <div class="colorBox" style="background-color: blue;" data-index="4"></div>
+                        <div class="colorBox" style="background-color: yellow;" data-index="5"></div>
+                        <div class="colorBox" style="background-color: orange;" data-index="6"></div>
+                        <div class="colorBox" style="background-color: purple;" data-index="7"></div>
+                        <div class="colorBox" style="background-color: pink;" data-index="8"></div>
+                        <div class="colorBox" style="background-color: white;" data-index="9"></div>
+                        <div class="colorBox" style="background-color: dimgray;" data-index="10"></div>
+                    </div>
+                </div>
+</body>
+
+</html>
