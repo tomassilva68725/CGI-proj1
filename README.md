@@ -16,17 +16,17 @@ their individual values afects the curve display immediately.
 * '6' : Curve 6
 
 ### Manipulate the curve:
-'↑' : Increase coefficient
-'↓' : Decrease coefficient
-'←' : Choose previous coefficient
-'→' : Choose next coefficient
-'⤒' : Increase upper limit
-'⤓' : Decrease upper limit
-'+' : Increase number of points
-'-' : Decrease number of points
-' ' : Toggle Animation
-'r' : Reset coefficientes
-'p' : Toggle Lines/Points
+* '↑' : Increase coefficient
+* '↓' : Decrease coefficient
+* '←' : Choose previous coefficient
+* '→' : Choose next coefficient
+* '⤒' : Increase upper limit
+* '⤓' : Decrease upper limit
+* '+' : Increase number of points
+* '-' : Decrease number of points
+* ' ' : Toggle Animation
+* 'r' : Reset coefficientes
+* 'p' : Toggle Lines/Points
 
 ### Movement:
 * Left click on the mouse and drag to move the primitive
